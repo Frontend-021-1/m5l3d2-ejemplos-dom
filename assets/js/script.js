@@ -52,6 +52,6 @@ forms[2].addEventListener('submit', (event) => {
 
   const result = invertirPalabra(palabraInvertir.value);
   invertido.textContent = result;
-
-  forms[2].reset();
+  // alternativa para no volver a seleccionar el formulario
+  event.target.reset();
 });
