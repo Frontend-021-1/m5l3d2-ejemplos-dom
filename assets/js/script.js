@@ -33,3 +33,25 @@ forms[1].addEventListener('submit', (event) => {
 
   forms[1].reset();
 });
+
+const palabraInvertir = document.getElementById('palabraInvertir');
+const invertido = document.getElementById('invertido');
+
+const invertirPalabra = (palabra) => {
+  let resultado = '';
+
+  for (let i = 0; i < palabra.length; i++) {
+    resultado = palabra[i] + resultado;
+  }
+
+  return resultado;
+};
+
+forms[2].addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  const result = invertirPalabra(palabraInvertir.value);
+  invertido.textContent = result;
+
+  forms[2].reset();
+});
