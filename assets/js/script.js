@@ -34,6 +34,7 @@ forms[1].addEventListener('submit', (event) => {
   forms[1].reset();
 });
 
+// Ejercicio 3: Invertir Palabra
 const palabraInvertir = document.getElementById('palabraInvertir');
 const invertido = document.getElementById('invertido');
 
