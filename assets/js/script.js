@@ -17,4 +17,19 @@ forms[0].addEventListener('submit', (event) => {
   result = repetirPalabras(palabra.value, vecesRepetir.value);
 
   repeticiones.textContent = result;
+
+  forms[0].reset();
+});
+
+// Ejercicio 2: Cambiar fonro
+
+const color = document.getElementById('color');
+const parrafo = document.getElementById('cambiarFondo');
+
+forms[1].addEventListener('submit', (event) => {
+  event.preventDefault();
+
+  parrafo.style.backgroundColor = color.value;
+
+  forms[1].reset();
 });

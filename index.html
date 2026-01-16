@@ -29,7 +29,7 @@
       <section class="mb-4">
         <h2>Repetir palabra</h2>
 
-        <form>
+        <form class="border rounded p-3">
           <div class="mb-3">
             <label for="palabra" class="form-label">Palabra</label>
             <input
@@ -50,6 +50,58 @@
         </form>
 
         <h4 id="repeticiones" class="my-3"></h4>
+      </section>
+
+      <section class="mb-4">
+        <h2>Cambiar color de fondo</h2>
+        <p id="cambiarFondo">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis, culpa
+          ducimus. Velit impedit debitis facilis maxime porro inventore dolor
+          maiores explicabo assumenda neque, sapiente, in, molestiae id illo
+          harum sit! Quas, odit dignissimos veritatis accusamus iure culpa illo
+          ea incidunt consectetur deserunt maiores fugiat amet? Sit blanditiis
+          ullam ratione dolorem voluptates expedita dolores debitis similique!
+          Optio deserunt aliquid qui veritatis? Quos cum quaerat laboriosam quod
+          necessitatibus eos voluptatibus, quisquam eius voluptate beatae at
+          esse repellendus mollitia repellat quidem ducimus debitis animi
+          placeat quo ad aperiam natus et hic! Debitis, dolore.
+        </p>
+        <!-- 2. Cambiar color de fondo -->
+        <form class="border rounded p-3">
+          <div class="mb-3">
+            <label for="color" class="form-label">Elija un color</label>
+            <input
+              type="color"
+              name="color"
+              id="color"
+              class="form-control form-control-color"
+            />
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-secondary">Aplicar!</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- 3. Invertir texto -->
+      <section class="mb-4">
+        <h2>Invertir texto</h2>
+        <form class="border rounded p-3">
+          <div class="mb-3">
+            <label for="palabraInvertir" class="form-label"
+              >Ingresa una palabra</label
+            >
+            <input
+              type="text"
+              name="palabraInvertir"
+              id="palabraInvertir"
+              class="form-control"
+            />
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-warning">Invertir</button>
+          </div>
+        </form>
       </section>
     </main>
   </body>
